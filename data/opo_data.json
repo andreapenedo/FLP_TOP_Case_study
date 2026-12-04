@@ -1,0 +1,562 @@
+{
+    "unit_operations": {
+        "S-101": {
+            "Moisture_content": 0.10,
+            "Water": 0.640,
+            "Ash": 0.023,
+            "Lignin": 0.113,
+            "Hemicellulose": 0.093,
+            "Cellulose": 0.051,
+            "Lipids": 0.032,
+            "Protein": 0.019,
+            "Carbohydrates": 0.025,
+            "Phenols": 0.004
+        },
+
+        "R-101": {
+            "Yield": 0.917,
+            "Tau": 2,
+            "T": 323.15,
+            "P": 101325,
+            "Solvent_Ratio": 30,
+            "Agitation": 350,
+            "Neutral_Oil_Composition": 0.95,
+            "FFA_Composition": 0.05
+        },
+
+        "F-101": {
+            "Split": {
+                "Water": 0.01,
+                "Ash": 1,
+                "Lignin_Fiber": 1,
+                "Hemicellulose": 1,
+                "Cellulose": 1,
+                "Lipids": 1,
+                "Protein": 1,
+                "Carbohydrates": 1,
+                "Phenolic_Compounds": 1,
+                "Hexane": 0.01,
+                "Neutral_Oil": 0.01,
+                "FFA": 0.01
+            },
+            "Moisture": 0
+        },
+
+        "V-101": {
+            "P": 101325,
+            "T": 343.15
+        },
+
+        "B-301": {
+            "Boiler_efficiency": 0.80,
+            "Heat_fraction": 0.50,
+            "Electricity_fraction": 0.35,
+            "LHV": 15330,
+            "Elemental_composition": {
+                "C": 0.495,
+                "H": 0.054,
+                "O": 0.437,
+                "N": 0.013,
+                "S": 0.001
+            },
+            "h_steam": 2706.7,
+            "h_water": 104.89
+        },
+
+        "R-201": {
+            "Yield": 0.98,
+            "Tau": 0.5,
+            "T": 353.15,
+            "P": 101325,
+            "Agitation": 350
+        },
+
+        "C-201": {
+            "Split": {
+                "Water": 1,
+                "Hexane": 0.05,
+                "Neutral_Oil": 0.01,
+                "FFA": 0.30,
+                "Soapstock": 1,
+                "SodiumHydroxide": 1
+            },
+            "Moisture": 0
+       },
+
+       "F-201": {
+            "Split": {
+                "Water": 0.05,
+                "Hexane": 0.05,
+                "Neutral_Oil": 0.001,
+                "FFA": 0.05
+            },
+            "Moisture": 0
+       }
+    },
+
+    "capacity_range": {
+        "Q_min": 27.32,
+        "Q_max": 3500.0,
+        "n_points": 15
+    },
+
+    "techno_economic": {
+        "CEPCI": 800,
+        "Operating_Hours": 5856
+    },
+
+    "stream_prices": {
+        "1": 0,
+        "Water": 0.00143,
+        "Electricity": 0.1122,
+        "Steam": 0.018,
+        "Hexane": 1.03, 
+        "SodiumHydroxide": 0.52,
+        "Oil": 2
+    },
+
+    "cooperatives": {
+
+        "Cooperative A": {
+            "Latitude": 41.356423,
+            "Longitude": 0.662246,
+            "Production": 900,
+            "Oil": 225
+        },
+
+        "Cooperative B": {
+            "Latitude": 41.395051,
+            "Longitude": 0.721664,
+            "Production": 1176,
+            "Oil": 294
+        },
+
+        "Cooperative C": {
+            "Latitude": 41.377411,
+            "Longitude": 0.77089,
+            "Production": 1176,
+            "Oil": 294
+        },
+
+        "Cooperative D": {
+            "Latitude": 41.483199,
+            "Longitude": 0.616409,
+            "Production": 460,
+            "Oil": 115
+        },
+
+        "Cooperative E": {
+            "Latitude": 41.448169,
+            "Longitude": 0.739855,
+            "Production": 240,
+            "Oil": 60
+        },
+
+        "Cooperative F": {
+            "Latitude": 41.365239,
+            "Longitude": 0.507272,
+            "Production": 2800,
+            "Oil": 700
+        },
+
+        "Cooperative G": {
+            "Latitude": 41.412371,
+            "Longitude": 0.685434,
+            "Production": 800,
+            "Oil": 200
+        },
+
+        "Cooperative H": {
+            "Latitude": 41.42368,
+            "Longitude": 0.863094,
+            "Production": 2400,
+            "Oil": 600
+        },
+
+        "Cooperative I": {
+            "Latitude": 41.427377,
+            "Longitude": 0.974396,
+            "Production": 320,
+            "Oil": 80
+        },
+
+        "Cooperative J": {
+            "Latitude": 41.3254,
+            "Longitude": 0.629269,
+            "Production": 160,
+            "Oil": 40
+        },
+
+        "Cooperative K": {
+            "Latitude": 41.518305,
+            "Longitude": 0.867438,
+            "Production": 1176,
+            "Oil": 294
+        },
+        
+        "Cooperative L": {
+            "Latitude": 41.55014,
+            "Longitude": 1.040168,
+            "Production": 1200,
+            "Oil": 300
+        },
+
+        "Cooperative M": {
+            "Latitude": 41.424209,
+            "Longitude": 0.937685,
+            "Production": 600,
+            "Oil": 150
+        },
+
+        "Cooperative N": {
+            "Latitude": 41.521011,
+            "Longitude": 0.593103,
+            "Production": 2840,
+            "Oil": 710
+        },
+
+        "Cooperative O": {
+            "Latitude": 41.496662,
+            "Longitude": 1.003785,
+            "Production": 160,
+            "Oil": 40
+        },
+
+        "Cooperative P": {
+            "Latitude": 41.542233,
+            "Longitude": 0.920915,
+            "Production": 1800,
+            "Oil": 450
+        },
+
+        "Cooperative Q": {
+            "Latitude": 41.523844,
+            "Longitude": 0.860315,
+            "Production": 800,
+            "Oil": 200
+        },
+
+        "Cooperative R": {
+            "Latitude": 41.497622,
+            "Longitude": 0.767791,
+            "Production": 1400,
+            "Oil": 350
+        }
+    },
+
+    "clients": {
+        "Wood flooring manufacturer": {
+            "Latitude": 41.536914,
+            "Longitude": 0.913898,
+            "Demand": 2500000.0
+        },
+
+        "LNG regasification facility": {
+            "Latitude": 41.53741,
+            "Longitude": 0.914552,
+            "Demand": 1000000.0
+        },
+
+        "Cereal malting plant": {
+            "Latitude": 41.537311,
+            "Longitude": 0.915216,
+            "Demand": 12000000.0
+        },
+
+        "Precast concrete manufacturer": {
+            "Latitude": 41.511157,
+            "Longitude": 0.890419,
+            "Demand": 4000000.0
+        },
+
+        "Insulation materials manufacturer": {
+            "Latitude": 41.513734,
+            "Longitude": 0.890744,
+            "Demand": 2500000.0
+        },
+
+        "Vegetable oil processor": {
+            "Latitude": 41.510622,
+            "Longitude": 0.847164,
+            "Demand": 6000000.0
+        },
+
+        "Meat processing company": {
+            "Latitude": 41.508083,
+            "Longitude": 0.848115,
+            "Demand": 5000000.0
+        },
+
+        "Rubber manufacturer": {
+            "Latitude": 41.506649,
+            "Longitude": 0.846904,
+            "Demand": 2500000.0
+        },
+
+        "Polymer manufacturer": {
+            "Latitude": 41.506284,
+            "Longitude": 0.846499,
+            "Demand": 4000000.0
+        },
+
+        "Fruit and vegetable company": {
+            "Latitude": 41.522476,
+            "Longitude": 0.875305,
+            "Demand": 6000000.0
+        },
+
+        "Municipal swimming pool": {
+            "Latitude": 41.429571,
+            "Longitude": 0.9709,
+            "Demand": 1000000.0
+        },
+
+        "Nut processor": {
+            "Latitude": 41.36615,
+            "Longitude": 0.509148,
+            "Demand": 5000000.0
+        },
+        
+        "Sports hall": {
+            "Latitude": 41.364177,
+            "Longitude": 0.509931,
+            "Demand": 1200000.0
+        }
+    },
+
+    "polygons": {
+        "Les Pedreres": {
+            "Latitude": 41.549764,
+            "Longitude": 0.925469
+        },
+        "Sector A": {
+            "Latitude": 41.425328,
+            "Longitude": 0.938494
+        },
+        "Grans Industries": {
+            "Latitude": 41.512900,
+            "Longitude": 0.885901
+        },
+        "Les Verdunes": {
+            "Latitude": 41.511108,
+            "Longitude": 0.846205
+        },
+        "Borges Blanques": {
+            "Latitude": 41.521134,
+            "Longitude": 0.878246
+        },
+        "Juneda": {
+            "Latitude": 41.430211,
+            "Longitude": 0.970820
+        },
+        "Aitona": {
+            "Latitude": 41.498301,
+            "Longitude": 0.463797
+        },
+        "Camí del Tossal Roig": {
+            "Latitude": 41.571612,
+            "Longitude": 0.608454
+        },
+        "Pla Dolé": {
+            "Latitude": 41.559816,
+            "Longitude": 0.622680
+        },
+        "Alcarràs": {
+            "Latitude": 41.573238,
+            "Longitude": 0.518975
+        },
+        "Camí del Tossalet Roig": {
+            "Latitude": 41.576544,
+            "Longitude": 0.504684
+        },
+        "Galileo": {
+            "Latitude": 41.575180,
+            "Longitude": 0.549724
+        },
+        "Homs": {
+            "Latitude": 41.569096,
+            "Longitude": 0.536399
+        },
+        "La Rebosa": {
+            "Latitude": 41.570830,
+            "Longitude": 0.534382
+        },
+        "Panamá": {
+            "Latitude": 41.558339,
+            "Longitude": 0.505886
+        },
+        "Polinasa": {
+            "Latitude": 41.554534,
+            "Longitude": 0.496294
+        },
+        "Revés": {
+            "Latitude": 41.572933,
+            "Longitude": 0.547535
+        },
+        "Alcoletge": {
+            "Latitude": 41.652056,
+            "Longitude": 0.689564
+        },
+        "La Nora": {
+            "Latitude": 41.656241,
+            "Longitude": 0.693083
+        },
+        "Alfarràs": {
+            "Latitude": 41.818904,
+            "Longitude": 0.569637
+        },
+        "Alfarràs 2": {
+            "Latitude": 41.830465,
+            "Longitude": 0.574583
+        },
+        "Alfarràs 3": {
+            "Latitude": 41.837339,
+            "Longitude": 0.571632
+        },
+        "Martí Casals": {
+            "Latitude": 41.836892,
+            "Longitude": 0.569688
+        },
+        "SAU1-SAU2": {
+            "Latitude": 41.519784,
+            "Longitude": 0.620213
+        },
+        "L' Era del Compte": {
+            "Latitude": 41.730266,
+            "Longitude": 0.428295
+        },
+        "El Pla de la Creu": {
+            "Latitude": 41.718623,
+            "Longitude": 0.450203
+        },
+        "PP 5": {
+            "Latitude": 41.801103,
+            "Longitude": 0.572062
+        },
+        "Alpicat Lúdic": {
+            "Latitude": 41.670251,
+            "Longitude": 0.554810
+        },
+        "Artesa de Lleida": {
+            "Latitude": 41.551499,
+            "Longitude": 0.709369
+        },
+        "Corbíns": {
+            "Latitude": 41.685981,
+            "Longitude": 0.694145
+        },
+        "Sud5": {
+            "Latitude": 41.625676,
+            "Longitude": 0.717587
+        },
+        "Parc Agrobiotech": {
+            "Latitude": 41.605127,
+            "Longitude": 0.605793
+        },
+        "Camí dels Frares": {
+            "Latitude": 41.612972,
+            "Longitude": 0.681968
+        },
+        "El Segre": {
+            "Latitude": 41.622950,
+            "Longitude": 0.660725
+        },
+        "Mecanova": {
+            "Latitude": 41.612122,
+            "Longitude": 0.658064
+        },
+        "SAU-I": {
+            "Latitude": 41.365343,
+            "Longitude": 0.510778
+        },
+        "SUD-4": {
+            "Latitude": 41.690909,
+            "Longitude": 0.599506
+        },
+        "Soses": {
+            "Latitude": 41.536483,
+            "Longitude": 0.484321
+        },
+        "Raconada": {
+            "Latitude": 41.676630,
+            "Longitude": 0.593133
+        },
+        "Torrefarrera": {
+            "Latitude": 41.667751,
+            "Longitude": 0.606394
+        },
+        "Panamá (Torres de Segre)": {
+            "Latitude": 41.532869,
+            "Longitude": 0.514963,
+            "Name": "Panamá"
+        },
+        "Torre-serona": {
+            "Latitude": 41.677159,
+            "Longitude": 0.629718
+        },
+        "Vilanova de la Barca": {
+            "Latitude": 41.691710,
+            "Longitude": 0.733144
+        },
+        "Agramunt 1": {
+            "Latitude": 41.788201,
+            "Longitude": 1.092045
+        },
+        "Agramunt 2": {
+            "Latitude": 41.780385,
+            "Longitude": 1.111336
+        },
+        "Agramunt 3": {
+            "Latitude": 41.781553,
+            "Longitude": 1.103064
+        },
+        "Agramunt 4": {
+            "Latitude": 41.778065,
+            "Longitude": 1.095650
+        },
+        "La Torre": {
+            "Latitude": 41.776625,
+            "Longitude": 1.099448
+        },
+        "Eduard Franquesa": {
+            "Latitude": 41.656481,
+            "Longitude": 1.091166
+        },
+        "La Sera 2": {
+            "Latitude": 41.656497,
+            "Longitude": 1.091155
+        },
+        "Belianes": {
+            "Latitude": 41.566254,
+            "Longitude": 1.014186
+        },
+        "Bellpuig": {
+            "Latitude": 41.632236,
+            "Longitude": 1.004369
+        },
+        "Ponnet": {
+            "Latitude": 41.647455,
+            "Longitude": 1.122773
+        },
+        "Riambau": {
+            "Latitude": 41.653371,
+            "Longitude": 1.146677
+        },
+        "Boscarró": {
+            "Latitude": 41.665859,
+            "Longitude": 1.145368
+        },
+        "Llevant": {
+            "Latitude": 41.654782,
+            "Longitude": 1.156129
+        },
+        "La Canaleta": {
+            "Latitude": 41.666260,
+            "Longitude": 1.132815
+        },
+        "Vilagrassa": {
+            "Latitude": 41.647310,
+            "Longitude": 1.112366
+        }
+    }
+}

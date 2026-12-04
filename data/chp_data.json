@@ -1,0 +1,259 @@
+{
+    "unit_operations": {
+        "S-101": {
+            "Moisture_content": 0.20,
+            "Water": 0.640,
+            "Ash": 0.023,
+            "Lignin": 0.113,
+            "Hemicellulose": 0.093,
+            "Cellulose": 0.051,
+            "Lipids": 0.032,
+            "Protein": 0.019,
+            "Carbohydrates": 0.025,
+            "Phenols": 0.004
+        },
+
+        "B-101": {
+            "Boiler_efficiency": 0.80,
+            "Heat_fraction": 0.50,
+            "Electricity_fraction": 0.35,
+            "LHV": 17900,
+            "Elemental_composition": {
+                "C": 0.495,
+                "H": 0.054,
+                "O": 0.437,
+                "N": 0.013,
+                "S": 0.001
+            },
+            "h_steam": 2706.7,
+            "h_water": 104.89
+        }
+    },
+
+    "capacity_range": {
+        "Q_min": 27.32,
+        "Q_max": 3500.0,
+        "n_points": 15
+    },
+
+    "techno_economic": {
+        "CEPCI": 800,
+        "Operating_Hours": 5856
+    },
+
+    "stream_prices": {
+        "1": 0,
+        "Water": 0.00143,
+        "Electricity": 0.1122,
+        "Steam": 0.018
+    },
+
+    "cooperatives": {
+
+        "Cooperative A": {
+            "Latitude": 41.356423,
+            "Longitude": 0.662246,
+            "Production": 900,
+            "Oil": 225
+        },
+
+        "Cooperative B": {
+            "Latitude": 41.395051,
+            "Longitude": 0.721664,
+            "Production": 1176,
+            "Oil": 294
+        },
+
+        "Cooperative C": {
+            "Latitude": 41.377411,
+            "Longitude": 0.77089,
+            "Production": 1176,
+            "Oil": 294
+        },
+
+        "Cooperative D": {
+            "Latitude": 41.483199,
+            "Longitude": 0.616409,
+            "Production": 460,
+            "Oil": 115
+        },
+
+        "Cooperative E": {
+            "Latitude": 41.448169,
+            "Longitude": 0.739855,
+            "Production": 240,
+            "Oil": 60
+        },
+
+        "Cooperative F": {
+            "Latitude": 41.365239,
+            "Longitude": 0.507272,
+            "Production": 2800,
+            "Oil": 700
+        },
+
+        "Cooperative G": {
+            "Latitude": 41.412371,
+            "Longitude": 0.685434,
+            "Production": 800,
+            "Oil": 200
+        },
+
+        "Cooperative H": {
+            "Latitude": 41.42368,
+            "Longitude": 0.863094,
+            "Production": 2400,
+            "Oil": 600
+        },
+
+        "Cooperative I": {
+            "Latitude": 41.427377,
+            "Longitude": 0.974396,
+            "Production": 320,
+            "Oil": 80
+        },
+
+        "Cooperative J": {
+            "Latitude": 41.3254,
+            "Longitude": 0.629269,
+            "Production": 160,
+            "Oil": 40
+        },
+
+        "Cooperative K": {
+            "Latitude": 41.518305,
+            "Longitude": 0.867438,
+            "Production": 1176,
+            "Oil": 294
+        },
+        
+        "Cooperative L": {
+            "Latitude": 41.55014,
+            "Longitude": 1.040168,
+            "Production": 1200,
+            "Oil": 300
+        },
+
+        "Cooperative M": {
+            "Latitude": 41.424209,
+            "Longitude": 0.937685,
+            "Production": 600,
+            "Oil": 150
+        },
+
+        "Cooperative N": {
+            "Latitude": 41.521011,
+            "Longitude": 0.593103,
+            "Production": 2840,
+            "Oil": 710
+        },
+
+        "Cooperative O": {
+            "Latitude": 41.496662,
+            "Longitude": 1.003785,
+            "Production": 160,
+            "Oil": 40
+        },
+
+        "Cooperative P": {
+            "Latitude": 41.542233,
+            "Longitude": 0.920915,
+            "Production": 1800,
+            "Oil": 450
+        },
+
+        "Cooperative Q": {
+            "Latitude": 41.523844,
+            "Longitude": 0.860315,
+            "Production": 800,
+            "Oil": 200
+        },
+
+        "Cooperative R": {
+            "Latitude": 41.497622,
+            "Longitude": 0.767791,
+            "Production": 1400,
+            "Oil": 350
+        }
+    },
+
+    "clients": {
+        "Wood flooring manufacturer": {
+            "Latitude": 41.536914,
+            "Longitude": 0.913898,
+            "Demand": 2500000.0
+        },
+
+        "LNG regasification facility": {
+            "Latitude": 41.53741,
+            "Longitude": 0.914552,
+            "Demand": 1000000.0
+        },
+
+        "Cereal malting plant": {
+            "Latitude": 41.537311,
+            "Longitude": 0.915216,
+            "Demand": 12000000.0
+        },
+
+        "Precast concrete manufacturer": {
+            "Latitude": 41.511157,
+            "Longitude": 0.890419,
+            "Demand": 4000000.0
+        },
+
+        "Insulation materials manufacturer": {
+            "Latitude": 41.513734,
+            "Longitude": 0.890744,
+            "Demand": 2500000.0
+        },
+
+        "Vegetable oil processor": {
+            "Latitude": 41.510622,
+            "Longitude": 0.847164,
+            "Demand": 6000000.0
+        },
+
+        "Meat processing company": {
+            "Latitude": 41.508083,
+            "Longitude": 0.848115,
+            "Demand": 5000000.0
+        },
+
+        "Rubber manufacturer": {
+            "Latitude": 41.506649,
+            "Longitude": 0.846904,
+            "Demand": 2500000.0
+        },
+
+        "Polymer manufacturer": {
+            "Latitude": 41.506284,
+            "Longitude": 0.846499,
+            "Demand": 4000000.0
+        },
+
+        "Fruit and vegetable company": {
+            "Latitude": 41.522476,
+            "Longitude": 0.875305,
+            "Demand": 6000000.0
+        },
+
+        "Municipal swimming pool": {
+            "Latitude": 41.429571,
+            "Longitude": 0.9709,
+            "Demand": 1000000.0
+        },
+
+        "Nut processor": {
+            "Latitude": 41.36615,
+            "Longitude": 0.509148,
+            "Demand": 5000000.0
+        },
+
+        "Sports hall": {
+            "Latitude": 41.364177,
+            "Longitude": 0.509931,
+            "Demand": 1200000.0
+        }
+    }
+}

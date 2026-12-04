@@ -1,0 +1,29 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.cache/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Temporary Excel files
+~$*.xlsx
+~$*.xls
+
+# Environment variables
+.env
+.env.*
+
+# Temporary and system files
+*.tmp
+Thumbs.db
+.DS_Store
+
+# Jupyter checkpoints
+.ipynb_checkpoints/

@@ -1,0 +1,173 @@
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns1="http://www.w3.org/1999/xlink" width="534pt" height="215pt" viewBox="0.00 0.00 534.35 214.91">
+<ns0:g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 210.91)">
+<ns0:polygon fill="#000000" stroke="none" points="-4,4 -4,-210.91 530.35,-210.91 530.35,4 -4,4" />
+
+<ns0:g id="edge4" class="edge">
+<ns0:title>124709486374:c-&gt;124709486395:c</ns0:title>
+<ns0:path fill="none" stroke="#98a2ad" d="M133.03,-50.04C138.24,-51.87 143.6,-53.76 148.89,-55.63" />
+<ns0:polygon fill="#98a2ad" stroke="#98a2ad" points="147.54,-58.86 158.13,-58.88 149.87,-52.26 147.54,-58.86" />
+<ns0:g id="a_edge4-label"><ns0:a ns1:title="Temperature: 298.15 K&#10;Pressure: 101325 Pa&#10;Solid flow: 1.09e+03 kmol/hr">
+<ns0:text text-anchor="middle" x="146.43" y="-58.37" font-family="Arial" font-size="14.00" fill="#e5e5e5"> 2</ns0:text>
+</ns0:a>
+</ns0:g>
+</ns0:g>
+
+<ns0:g id="edge9" class="edge">
+<ns0:title>124709486374:c-&gt;124709488544:w</ns0:title>
+<ns0:path fill="none" stroke="#98a2ad" stroke-width="1.6" d="M125.41,-13.17C130.41,-10.83 135.62,-8.81 140.8,-7.45 163.18,-1.59 169.71,-7.2 192.84,-7.2" />
+<ns0:g id="a_edge9-label"><ns0:a ns1:title="Temperature: 298.15 K&#10;Pressure: 101325 Pa&#10;Gas flow: 107 kmol/hr">
+<ns0:text text-anchor="middle" x="146.43" y="-9.9" font-family="Arial" font-size="14.00" fill="#e5e5e5"> 3</ns0:text>
+</ns0:a>
+</ns0:g>
+</ns0:g>
+
+<ns0:g id="edge2" class="edge">
+<ns0:title>124709486395:c-&gt;124709486401:c</ns0:title>
+<ns0:path fill="none" stroke="#98a2ad" d="M234.12,-72.2C239.11,-72.2 244.31,-72.2 249.51,-72.2" />
+<ns0:polygon fill="#98a2ad" stroke="#98a2ad" points="249.31,-75.7 259.31,-72.2 249.31,-68.7 249.31,-75.7" />
+<ns0:g id="a_edge2-label"><ns0:a ns1:title="Temperature: 298.15 K&#10;Pressure: 101325 Pa&#10;Solid flow: 1.09e+03 kmol/hr">
+<ns0:text text-anchor="middle" x="247.43" y="-74.65" font-family="Arial" font-size="14.00" fill="#e5e5e5"> 4</ns0:text>
+</ns0:a>
+</ns0:g>
+</ns0:g>
+
+<ns0:g id="edge5" class="edge">
+<ns0:title>124709486401:c-&gt;124709486407:c</ns0:title>
+<ns0:path fill="none" stroke="#98a2ad" d="M344.07,-92.47C353.27,-97.07 363,-101.92 372.05,-106.45 373.15,-107 374.25,-107.55 375.37,-108.11" />
+<ns0:polygon fill="#98a2ad" stroke="#98a2ad" points="373.71,-111.19 384.22,-112.54 376.84,-104.93 373.71,-111.19" />
+<ns0:g id="a_edge5-label"><ns0:a ns1:title="Temperature: 298.15 K&#10;Pressure: 101325 Pa&#10;Solid flow: 1.09e+03 kmol/hr">
+<ns0:text text-anchor="middle" x="361.93" y="-108.9" font-family="Arial" font-size="14.00" fill="#e5e5e5"> 5</ns0:text>
+</ns0:a>
+</ns0:g>
+</ns0:g>
+
+<ns0:g id="edge1" class="edge">
+<ns0:title>124709486407:c-&gt;124709488580:w</ns0:title>
+<ns0:path fill="none" stroke="#98a2ad" stroke-width="2.2" d="M450.12,-157.07C466.04,-173.15 490.48,-192.2 516.87,-192.2" />
+<ns0:g id="a_edge1-label"><ns0:a ns1:title="Temperature: 298.15 K&#10;Pressure: 101325 Pa&#10;Gas flow: 282 kmol/hr">
+<ns0:text text-anchor="middle" x="498.18" y="-193.61" font-family="Arial" font-size="14.00" fill="#e5e5e5"> 8</ns0:text>
+</ns0:a>
+</ns0:g>
+</ns0:g>
+
+<ns0:g id="edge8" class="edge">
+<ns0:title>124709486407:c-&gt;124709488592:w</ns0:title>
+<ns0:path fill="none" stroke="#98a2ad" stroke-width="1.6" d="M481.22,-129.32C490.04,-129.25 499.11,-129.81 507.55,-131.45 511.93,-132.3 512.4,-135.2 516.87,-135.2" />
+<ns0:g id="a_edge8-label"><ns0:a ns1:title="Temperature: 393.15 K&#10;Pressure: 202650 Pa&#10;Gas flow: 174 kmol/hr">
+<ns0:text text-anchor="middle" x="498.18" y="-133.9" font-family="Arial" font-size="14.00" fill="#e5e5e5"> 9</ns0:text>
+</ns0:a>
+</ns0:g>
+</ns0:g>
+
+<ns0:g id="edge10" class="edge">
+<ns0:title>124709486407:c-&gt;124709488604:w</ns0:title>
+<ns0:path fill="none" stroke="#98a2ad" d="M450.12,-113.33C466.04,-97.25 490.48,-78.2 516.87,-78.2" />
+<ns0:g id="a_edge10-label"><ns0:a ns1:title="Temperature: 298.15 K&#10;Pressure: 101325 Pa&#10;Solid flow: 80.5 kmol/hr">
+<ns0:text text-anchor="middle" x="498.18" y="-86.58" font-family="Arial" font-size="14.00" fill="#e5e5e5"> 10</ns0:text>
+</ns0:a>
+</ns0:g>
+</ns0:g>
+
+<ns0:g id="edge3" class="edge">
+<ns0:title>124709488496:e-&gt;124709486374:c</ns0:title>
+<ns0:path fill="none" stroke="#98a2ad" stroke-width="2.2" d="M10.8,-35.2C22.46,-35.2 35.11,-35.2 46.76,-35.2" />
+<ns0:g id="a_edge3-label"><ns0:a ns1:title="Temperature: 298.15 K&#10;Pressure: 101325 Pa&#10;Solid flow: 1.19e+03 kmol/hr">
+<ns0:text text-anchor="middle" x="28.93" y="-37.65" font-family="Arial" font-size="14.00" fill="#e5e5e5"> S1</ns0:text>
+</ns0:a>
+</ns0:g>
+</ns0:g>
+
+<ns0:g id="edge6" class="edge">
+<ns0:title>124709488508:e-&gt;124709486407:c</ns0:title>
+<ns0:path fill="none" stroke="#98a2ad" stroke-width="1.6" d="M309.33,-192.2C343.48,-192.2 378.29,-173.15 401.57,-157.07" />
+<ns0:g id="a_edge6-label"><ns0:a ns1:title="Temperature: 298.15 K&#10;Pressure: 101325 Pa&#10;Liquid flow: 174 kmol/hr">
+<ns0:text text-anchor="middle" x="361.93" y="-185.09" font-family="Arial" font-size="14.00" fill="#e5e5e5"> S6</ns0:text>
+</ns0:a>
+</ns0:g>
+</ns0:g>
+
+<ns0:g id="edge7" class="edge">
+<ns0:title>124709488520:e-&gt;124709486407:c</ns0:title>
+<ns0:path fill="none" stroke="#98a2ad" stroke-width="2.2" d="M309.33,-135.2C328.28,-135.2 332.87,-132.28 351.8,-131.45 360.79,-131.05 363.05,-131.16 372.05,-131.45 374.54,-131.53 377.1,-131.63 379.68,-131.75" />
+<ns0:g id="a_edge7-label"><ns0:a ns1:title="Temperature: 298.15 K&#10;Pressure: 101325 Pa&#10;Gas flow: 232 kmol/hr">
+<ns0:text text-anchor="middle" x="361.93" y="-133.9" font-family="Arial" font-size="14.00" fill="#e5e5e5"> S7</ns0:text>
+</ns0:a>
+</ns0:g>
+</ns0:g>
+
+<ns0:g id="node1" class="node">
+<ns0:title>124709486374</ns0:title>
+<ns0:g id="a_node1"><ns0:a ns1:title="Heating duty: 5.72e+03 MJ/hr&#10;Utility cost: 35.1 USD/hr&#10;Purchase cost: 1,230,081 USD&#10;Installed equipment cost: 3,087,504 USD">
+<ns0:polygon fill="#555f69" stroke="none" points="132.8,-56.8 47.05,-56.8 47.05,-13.6 132.8,-13.6 132.8,-56.8" />
+<ns0:text text-anchor="middle" x="89.93" y="-37.65" font-family="Arial" font-size="14.00" fill="white">[0] S-101</ns0:text>
+<ns0:text text-anchor="middle" x="89.93" y="-21.9" font-family="Arial" font-size="14.00" fill="white">Spray dryer</ns0:text>
+</ns0:a>
+</ns0:g>
+</ns0:g>
+
+<ns0:g id="node2" class="node">
+<ns0:title>124709486395</ns0:title>
+<ns0:g id="a_node2"><ns0:a ns1:title="Electricity consumption: 25.2 kW&#10;Utility cost: 2.83 USD/hr&#10;Purchase cost: 106,260 USD&#10;Installed equipment cost: 240,148 USD">
+<ns0:polygon fill="#555f69" stroke="none" points="233.8,-93.8 160.05,-93.8 160.05,-50.6 233.8,-50.6 233.8,-93.8" />
+<ns0:text text-anchor="middle" x="196.93" y="-74.65" font-family="Arial" font-size="14.00" fill="white">[1] M-101</ns0:text>
+<ns0:text text-anchor="middle" x="196.93" y="-58.9" font-family="Arial" font-size="14.00" fill="white">Ball mill</ns0:text>
+</ns0:a>
+</ns0:g>
+</ns0:g>
+
+<ns0:g id="node3" class="node">
+<ns0:title>124709486401</ns0:title>
+<ns0:g id="a_node3"><ns0:a ns1:title="Electricity consumption: 15.8 kW&#10;Utility cost: 1.77 USD/hr&#10;Purchase cost: 22,214 USD&#10;Installed equipment cost: 50,204 USD">
+<ns0:polygon fill="#555f69" stroke="none" points="343.8,-93.8 261.05,-93.8 261.05,-50.6 343.8,-50.6 343.8,-93.8" />
+<ns0:text text-anchor="middle" x="302.43" y="-74.65" font-family="Arial" font-size="14.00" fill="white">[2] PM-101</ns0:text>
+<ns0:text text-anchor="middle" x="302.43" y="-58.9" font-family="Arial" font-size="14.00" fill="white">Pellet mill</ns0:text>
+</ns0:a>
+</ns0:g>
+</ns0:g>
+
+<ns0:g id="node4" class="node">
+<ns0:title>124709486407</ns0:title>
+<ns0:g id="a_node4"><ns0:a ns1:title="Electricity production: 1.58e+03 kW&#10;Cooling duty: -8.14e+03 MJ/hr&#10;Utility cost: -178 USD/hr&#10;Purchase cost: 140,931 USD&#10;Installed equipment cost: 339,643 USD">
+<ns0:polygon fill="#555f69" stroke="none" points="480.8,-156.8 380.05,-156.8 380.05,-113.6 480.8,-113.6 480.8,-156.8" />
+<ns0:text text-anchor="middle" x="430.43" y="-137.65" font-family="Arial" font-size="14.00" fill="white">[3] B-101</ns0:text>
+<ns0:text text-anchor="middle" x="430.43" y="-121.9" font-family="Arial" font-size="14.00" fill="white">Biomass CHP</ns0:text>
+</ns0:a>
+</ns0:g>
+</ns0:g>
+
+<ns0:g id="node5" class="node">
+<ns0:title>124709488580</ns0:title>
+<ns0:polygon fill="#f98f60" stroke="#98a2ad" points="526.35,-192.2 518.25,-199.4 518.25,-185 526.35,-192.2" />
+</ns0:g>
+
+<ns0:g id="node6" class="node">
+<ns0:title>124709488496</ns0:title>
+<ns0:polygon fill="#f98f60" stroke="#98a2ad" points="5.4,-40.6 0,-35.2 5.4,-29.8 10.8,-35.2 5.4,-40.6" />
+</ns0:g>
+
+<ns0:g id="node7" class="node">
+<ns0:title>124709488508</ns0:title>
+<ns0:polygon fill="#f98f60" stroke="#98a2ad" points="302.43,-197.6 297.03,-192.2 302.43,-186.8 307.82,-192.2 302.43,-197.6" />
+</ns0:g>
+
+<ns0:g id="node8" class="node">
+<ns0:title>124709488520</ns0:title>
+<ns0:polygon fill="#f98f60" stroke="#98a2ad" points="302.43,-140.6 297.03,-135.2 302.43,-129.8 307.82,-135.2 302.43,-140.6" />
+</ns0:g>
+
+<ns0:g id="node9" class="node">
+<ns0:title>124709488592</ns0:title>
+<ns0:polygon fill="#f98f60" stroke="#98a2ad" points="526.35,-135.2 518.25,-142.4 518.25,-128 526.35,-135.2" />
+</ns0:g>
+
+<ns0:g id="node10" class="node">
+<ns0:title>124709488544</ns0:title>
+<ns0:polygon fill="#f98f60" stroke="#98a2ad" points="202.33,-7.2 194.23,-14.4 194.23,0 202.33,-7.2" />
+</ns0:g>
+
+<ns0:g id="node11" class="node">
+<ns0:title>124709488604</ns0:title>
+<ns0:polygon fill="#f98f60" stroke="#98a2ad" points="526.35,-78.2 518.25,-85.4 518.25,-71 526.35,-78.2" />
+</ns0:g>
+</ns0:g>
+</ns0:svg>

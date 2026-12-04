@@ -1,0 +1,15 @@
+Heat costumer;Latitude;Longitude;Heat demand (GWh/year);Reference
+Wood flooring manufacturer;41.536914;0.913898;2.5;(Bergman & Bowe, 2011) 
+LNG regasification facility;41.53741;0.914552;1;(Uwitonze et al., 2014) 
+Cereal malting plant;41.537311;0.915216;12;(Hauner et al., 2019) 
+Precast concrete manufacturer;41.511157;0.890419;4;(Sebaibi & Boutouil, 2020)
+Insulation materials manufacturer;41.513734;0.890744;2.5;(Rusinko et al., 2021) 
+Vegetable oil processor;41.510622;0.847164;6;(Nouri et al., 2013) 
+Meat processing company;41.508083;0.848115;5;(Ware & Power, 2016) 
+Rubber manufacturer;41.506649;0.846904;2.5;(Piccioni et al., 2024) 
+Polymer  manufacturer;41.506284;0.846499;4;(Khripko et al., 2016) 
+Fruit and vegetable company;41.522476;0.875305;6;(Trajer et al., 2023) 
+Municipal swimming pool;41.429571;0.9709;1;(Mika et al., 2025) 
+Nut processor;41.36615;0.509148;5;(Sheikhshoaei et al., 2020) 
+Sports hall;41.364177;0.509931;1.2;(Katsaprakakis et al., 2023) 
+;;;;
